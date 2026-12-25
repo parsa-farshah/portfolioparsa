@@ -18,7 +18,7 @@ function YouShouldNowTxt() {
           theme ? "text-heading-light" : "text-heading-dark"
         }`}
       >
-        You Should To
+        Good to
         <span className={`px-3 ${carattere.className}`}>Know</span>{" "}
       </h4>
     </div>

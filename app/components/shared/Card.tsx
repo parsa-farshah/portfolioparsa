@@ -18,7 +18,7 @@ function Card({
   title = "Essential",
   description = "Simple, focused, effective.",
   badgeText,
-  price = "750",
+  price,
   priceDescription = "Perfect for personal sites and small teams.",
   buttonText = "start with essential",
   items = [
@@ -57,15 +57,17 @@ function Card({
             </div>
           )}
         </section>
-        {/* price */}
-        <section>
-          <div className="flex flex-col gap-2">
-            <span className="text-2xl font-bold">${price}</span>
-            <p className="text-xs text-gray-400 font-medium">
-              {priceDescription}
-            </p>
-          </div>
-        </section>
+        {/* price (only shown when a price is passed) */}
+        {price && (
+          <section>
+            <div className="flex flex-col gap-2">
+              <span className="text-2xl font-bold">${price}</span>
+              <p className="text-xs text-gray-400 font-medium">
+                {priceDescription}
+              </p>
+            </div>
+          </section>
+        )}
         {/* start button */}
         <button
           onClick={buttonAction}
@@ -81,7 +83,7 @@ function Card({
         <ul className="flex flex-col gap-3">
           {items.map((item) => {
             return (
-              <div className="flex gap-2">
+              <div key={item} className="flex gap-2">
                 <div className="p-1 bg-linear-to-br from-blue-500 to-blue-900 rounded-lg border border-blue-400/50">
                   <Check size={20} className="text-white" />
                 </div>

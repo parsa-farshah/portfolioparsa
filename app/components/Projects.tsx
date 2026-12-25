@@ -15,8 +15,7 @@ const Projects = () => {
       <h4
         className={`text-4xl md:text-5xl flex justify-center ${theme ? "text-heading-light" : "text-heading-dark"}`}
       >
-        What I can <span className={`px-3 ${carattere.className}`}>help</span>{" "}
-        with.
+        Selected <span className={`px-3 ${carattere.className}`}>Work</span>
       </h4>
     </div>
   );
