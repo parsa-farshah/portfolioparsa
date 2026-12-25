@@ -10,7 +10,7 @@ const sectionLinks: FooterLink[] = [
   { title: "Home", href: "#" },
   { title: "About", href: "#" },
   { title: "Projects", href: "#" },
-  { title: "Pricing", href: "#" },
+  { title: "Services", href: "#" },
   { title: "FAQ", href: "#" },
 ];
 
@@ -49,8 +49,9 @@ function Footer() {
               />
             </div>
             <p className={theme ? "text-body-light" : "text-body-dark"}>
-              Every project starts with a story. I turn those stories into
-              digital experiences that feel effortless and expressive.
+              Front-end developer based in Tehran with a background in software
+              engineering. I build fast, maintainable web apps with Next.js and
+              TypeScript — designed with care, built to last.
             </p>
             <SocialLinks />
           </div>

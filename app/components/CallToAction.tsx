@@ -27,14 +27,14 @@ function CallToAction() {
           <h3
             className={`text-3xl sm:text-4xl md:text-5xl ${theme ? "text-heading-light" : "text-heading-dark"}`}
           >
-            Your story,{" "}
-            <span className={carattere.className}>well designed.</span>
+            Let’s build something{" "}
+            <span className={carattere.className}>great.</span>
           </h3>
           <p
             className={`max-w-md text-sm sm:text-base ${theme ? "text-body-light" : "text-body-dark"}`}
           >
-            Every brand has a story worth telling – let’s design yours with
-            intention and style.
+            I’m open to full-time roles and selected freelance projects. Share
+            your idea, and I’ll help you turn it into a fast, reliable product.
           </p>
 
           {/* buttons */}
@@ -43,13 +43,13 @@ function CallToAction() {
               type="button"
               className="px-5 py-3 border-2 border-brand-border bg-brand rounded-md text-white font-semibold shadow-lg shadow-blue-500/30 cursor-pointer hover:scale-95 duration-300"
             >
-              Let’s Collaborate
+              Get in Touch
             </button>
             <button
               type="button"
               className={`px-5 py-3 border-2 border-outline rounded-md font-semibold cursor-pointer hover:scale-95 duration-300 ${theme ? "text-heading-light" : "text-heading-dark"}`}
             >
-              View Portfolio
+              View Projects
             </button>
           </div>
         </div>
