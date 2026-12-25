@@ -20,8 +20,8 @@ const TwoWaysToBegin = () => {
           theme ? "text-heading-light" : "text-heading-dark"
         }`}
       >
-        Two Ways To{" "}
-        <span className={`px-3 ${carattere.className}`}>Begin</span>{" "}
+        Ways to Work{" "}
+        <span className={`px-3 ${carattere.className}`}>Together</span>{" "}
       </h4>
       <TabsDemo />
       <div className="mt-20">

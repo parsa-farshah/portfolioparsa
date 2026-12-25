@@ -10,7 +10,7 @@ import { Slide } from "@mui/material";
 
 export default function NavBar() {
   const [active, setActive] = useState("");
-  const menuTitle: string[] = ["Home", "About", "Pricing", "FAQ"];
+  const menuTitle: string[] = ["Home", "About", "Services", "FAQ"];
   const { theme, updateTheme } = myData();
   const [menuOpen, setMenuOpen] = useState(false);
   return (

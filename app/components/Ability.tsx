@@ -42,28 +42,28 @@ export default function Ability() {
  
       {[
         {
-          text: "Web Design",
+          text: "Front-End Development",
           src: "/icons/pen.png",
           paragraph:
-            "I design modern, minimal websites that balance beauty with usability. Each layout is built to tell a story, guide visitors naturally, and feel effortless to navigate. From structure to typography, every detail is tuned for clarity and emotion, creating an experience that both looks and performs beautifully.",
+            "Production-ready interfaces built with Next.js, React and TypeScript. A component-based architecture and strict typing keep the codebase clean and easy to extend as the product grows.",
         },
         {
-          text: "UI/UX Design",
+          text: "API Integration",
           src: "/icons/flash.png",
           paragraph:
-            "I design modern, minimal websites that balance beauty with usability. Each layout is built to tell a story, guide visitors naturally, and feel effortless to navigate. From structure to typography, every detail is tuned for clarity and emotion, creating an experience that both looks and performs beautifully.",
+            "Reliable data layers with TanStack Query and Zustand — caching, loading, error and empty states handled properly, with type-safe models across the app.",
         },
         {
-          text: "Visual Direction",
+          text: "Pixel-Perfect UI",
           src: "/icons/diamond.png",
           paragraph:
-            "I design modern, minimal websites that balance beauty with usability. Each layout is built to tell a story, guide visitors naturally, and feel effortless to navigate. From structure to typography, every detail is tuned for clarity and emotion, creating an experience that both looks and performs beautifully.",
+            "Designs translated into precise, accessible interfaces with Tailwind CSS and a shared design system — consistent spacing, typography and layouts from mobile to large screens.",
         },
         {
           text: "Motion & Interaction",
           src: "/icons/cube.png",
           paragraph:
-            "I design modern, minimal websites that balance beauty with usability. Each layout is built to tell a story, guide visitors naturally, and feel effortless to navigate. From structure to typography, every detail is tuned for clarity and emotion, creating an experience that both looks and performs beautifully.",
+            "Scroll-driven GSAP animations and micro-interactions that guide attention and add personality, while keeping every page smooth and fast.",
         },
       ].map((item, i) => (
         <AbilitySlideSmooth
